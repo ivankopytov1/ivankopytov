@@ -1,0 +1,10 @@
+Apple is a tasty fruit.
+Programming in C++ is interesting.
+Algorithms and data structures.
+Files store information on disk.
+Another line starting with A.
+Hello world from laboratory work.
+Strings are arrays of characters.
+Always check pointers for NULL.
+End of the first file is near.
+Final tenth line of text.

@@ -1,0 +1,6 @@
+Programming in C++ is interesting.
+Files store information on disk.
+Hello world from laboratory work.
+Strings are arrays of characters.
+End of the first file is near.
+Final tenth line of text.
