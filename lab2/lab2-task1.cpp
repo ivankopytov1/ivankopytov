@@ -29,4 +29,4 @@ int main()
     return 0;
 }
 
-//Вывод: The sum of the series with precision e=0.0001: 0.330097
+//Вывод: The sum of the series with precision e=0.0001: 0.330097  (Сумма ряда с точностью e=0.0001: 0.330097)
