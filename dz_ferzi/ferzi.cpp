@@ -4,8 +4,27 @@
 using namespace std;
 
 const int N = 8;
-int q[N];     
+int q[N];
 int kol = 0;
+
+// Визуализация найденной корректной расстановки на доске 8x8
+void printBoard()
+{
+	cout << "  a b c d e f g h" << endl;
+	for (int i = 0; i < N; i++)
+	{
+		cout << N - i << " ";
+		for (int j = 0; j < N; j++)
+		{
+			if (q[i] == j)
+				cout << "Q ";
+			else
+				cout << ". ";
+		}
+		cout << N - i << endl;
+	}
+	cout << "  a b c d e f g h" << endl << endl;
+}
 
 bool mozhno(int r, int c)
 {
@@ -26,6 +45,10 @@ void postavit(int r)
 		for (int i = 0; i < N; i++)
 			cout << q[i] + 1 << " ";
 		cout << endl;
+
+		// Визуализация для всех 92 правильных расстановок
+		printBoard();
+
 		return;
 	}
 
