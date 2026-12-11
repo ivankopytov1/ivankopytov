@@ -1,5 +1,4 @@
 ﻿#include <iostream>
-#include <vector>
 #include <cmath>
 #include <windows.h>
 
@@ -18,19 +17,25 @@ int main() {
         return 1;
     }
 
-    // Создаем двумерный массив n x n, заполненный пробелами
-    vector<vector<char>> grid(n, vector<char>(n, ' '));
+    // Выделяем память под двумерный динамический массив n x n
+    char** grid = new char*[n];
+    for (int i = 0; i < n; ++i) {
+        grid[i] = new char[n];
+    }
+
     int center = n / 2;
 
+    // Заполняем массив с помощью манхэттенского расстояния
     for (int i = 0; i < n; ++i) {
         for (int j = 0; j < n; ++j) {
-            // Считаем расстояние от текущей клетки до центра
             int dist = abs(i - center) + abs(j - center);
 
             if (dist == center) {
                 grid[i][j] = '1'; // Граница ромба
             } else if (dist < center) {
                 grid[i][j] = '0'; // Внутренняя часть ромба
+            } else {
+                grid[i][j] = ' '; // Внешняя область
             }
         }
     }
@@ -42,6 +47,12 @@ int main() {
         }
         cout << "\n";
     }
+
+    // Освобождаем выделенную динамическую память
+    for (int i = 0; i < n; ++i) {
+        delete[] grid[i];
+    }
+    delete[] grid;
 
     return 0;
 }
